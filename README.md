@@ -2,6 +2,7 @@
 Two programs that I made to improve my skills on the C language.
 
 Both programs are really simple projects that I decided to make:
+
 *EntropyTask*: The idea is when you're not really sure you want to do something productive
 or just kill time, you can use this program. It's going to ask you a percentage of how often
 you want to work when asking this program. (if you put 100% you're always going to work.) and
