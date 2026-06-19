@@ -14,3 +14,5 @@ outputs in the same .txt file (on a new line).
 (literally a character) try to find the exit while the chaser (that would have been a dollar sign) try to find it
 first, but then I decided to just have one character that would try to find the exit. It's still pretty bad due
 to how it moves, but it works.
+
+Both of them only work on Linux by the way.
